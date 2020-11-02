@@ -25,7 +25,7 @@ if deepsight_directory == None: # If there is no environment variable defined...
     deepsight_directory = "C:/" # Set it to some default directory...
     raise # ... or throw an exception, requiring the user to have this environment variable set
 
-filepath = os.path.join(deepsight_directory, "relative/path/to/a/dataset.tiff")
+filepath = os.path.join(deepsight_directory, "relative/path/to/a/dataset.tif")
 
 import deepsight # Import the Deep Sight library and load a grid
 grid = deepsight.Grid.read(filepath)
@@ -39,8 +39,8 @@ All example datasets must be organized in a clear and consistent manner. Within 
 Each dataset should be in its own folder, named after the dataset (i.e. `BranchScan01`).
 
 Each dataset folder must contain the data in the appropriate format:
-* A multi-page TIFF file, named after the dataset (i.e. `BranchScan01.tiff`).
+* A multi-page TIFF file, named after the dataset (i.e. `BranchScan01.tif`).
 * An OpenVDB file, named after the dataset (i.e. `BranchScan01.vdb`).
-* A folder with individual TIFFs, called 'frames'. The individual TIFFs should be named after the corresponding dataset, followed by an underscore and an index, padded to 4 places. For example, if the dataset is called `BranchScan01`, then the 4th individual TIFF will be named `BranchScan01_0004.tiff`. The individual TIFFs would reside in the folder `%DEEPSIGHT_DIR%/01_DataSets/Wood/BranchScan01/frames` where `%DEEPSIGHT_DIR%` is the aforementioned Deep Sight base directory defined by an environment variable.
+* A folder with individual TIFFs, called 'frames'. The individual TIFFs should be named after the corresponding dataset, followed by an underscore and an index, padded to 4 places. For example, if the dataset is called `BranchScan01`, then the 4th individual TIFF will be named `BranchScan01_0004.tif`. The individual TIFFs would reside in the folder `%DEEPSIGHT_DIR%/01_DataSets/Wood/BranchScan01/frames` where `%DEEPSIGHT_DIR%` is the aforementioned Deep Sight base directory defined by an environment variable.
 * An optional folder, called `meta`. This is for any collateral data, notes, photos, etc. that are tied to the dataset but do not form part of the dataset itself.
 
